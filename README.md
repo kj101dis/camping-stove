@@ -1,4 +1,4 @@
-# 🔥 Camping Stove
+# Camping Stove
 
 I wanted a camping stove where I could actually **see the fire**, so I designed one with a ceramic glass window in the side. It runs on **wood or pellets**, and switching between them just means dropping a basket in or pulling it out.
 
@@ -9,11 +9,11 @@ I wanted a camping stove where I could actually **see the fire**, so I designed 
 
 ## What's cool about it
 
-- 🪟 **You can see through it.** The ceramic glass window lets you watch the flames without opening anything up.
-- 🪵 **Wood or pellets.** Use whatever fuel you've got.
-- 🧺 **Swappable basket.** Basket in for pellets, basket out for wood.
-- 🍳 **You can cook on it.** Set a pot or pan on top.
-- 🔩 **No welding.** It's all cut, bent, and riveted, so you don't need a welder to make one.
+- **You can see through it.** The ceramic glass window lets you watch the flames without opening anything up.
+- **Wood or pellets.** Use whatever fuel you've got.
+- **Swappable basket.** Basket in for pellets, basket out for wood.
+- **You can cook on it.** Set a pot or pan on top.
+- **No welding.** It's all cut, bent, and riveted, so you don't need a welder to make one.
 
 ## Specs
 
@@ -28,15 +28,15 @@ I wanted a camping stove where I could actually **see the fire**, so I designed 
 
 ## How to use it
 
-**🪵 Burning wood**
+**Burning wood**
 
 Take the pellet basket out, load in kindling and small split wood, and light it. Once it's going, add bigger pieces.
 
-**🟤 Burning pellets**
+**Burning pellets**
 
 Put the basket in and pour the pellets into it, then light them. The basket keeps the pellets piled together so they burn properly instead of spreading out all over the bottom.
 
-**🍳 Cooking**
+**Cooking**
 
 Just set your pot or pan on top. It works, but it's pretty basic right now. I want to add better cooking features in future versions.
 
@@ -50,16 +50,16 @@ Everything comes from flat 2 mm steel sheet:
 
 I'll add a full parts list and build guide once I've actually built one.
 
-## 📐 CAD
+## CAD
 
 Here's the full model if you want to look around, measure stuff, or export parts:
 
-👉 **[Open it in Onshape](https://cad.onshape.com/documents/b51638e993cea92bf8f32f49/w/e5243c6cc5660f26b4f68965/e/7d3784f2277a761d4b50636f?renderMode=0&uiState=6b0e17f6386a34719601864e)**
+ **[Open it in Onshape](https://cad.onshape.com/documents/b51638e993cea92bf8f32f49/w/e5243c6cc5660f26b4f68965/e/7d3784f2277a761d4b50636f?renderMode=0&uiState=6b0e17f6386a34719601864e)**
 
-## ⚠️ Stay safe
+##  Stay safe
 
-> [!WARNING]
-> This design hasn't been tested yet. If you build one, it's at your own risk.
+> [!CAUTION]
+> **Use at your own risk.** This design hasn't been tested. If you build or use this stove, you're responsible for your own safety. I'm **not responsible** for any injuries, burns, fires, carbon monoxide poisoning, or damage that happen from building or using it. If you get hurt, it's not my fault.
 
 A few important things:
 
@@ -70,7 +70,7 @@ A few important things:
 - **Don't walk away from a fire**, and let it cool completely before you pack it up.
 - **Do a test burn outside first** to burn off any oil on the new steel.
 
-## 🛠️ What's next
+## What's next
 
 - [ ] Build a real prototype and fire it up
 - [ ] Better cooking setup on top
@@ -78,13 +78,12 @@ A few important things:
 - [ ] Write a parts list and build guide
 - [ ] Post photos of the real thing
 
-## 👋 About
+## About
 
 Designed by me, [@kj101dis](https://github.com/kj101dis). If you build one or have ideas, feel free to open an issue. I'd love to see it!
 
-## 📄 License
+Big thanks to [@himanshu-m-sugandhi](https://github.com/himanshu-m-sugandhi) for helping me make this README. 
+
+## License
 
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Go ahead and build it, change it, and share it. Just **give me credit** and **don't sell it**.
-
-
-helped make read.md 
